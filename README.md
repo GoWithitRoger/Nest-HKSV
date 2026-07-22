@@ -1,3 +1,14 @@
+# Nest-HKSV
+
+> **Archived template copy.** This repository preserves a Homebridge platform-plugin template. I kept
+> it for reference, but it never became an installable Nest integration and I do not maintain it.
+>
+> For a current starting point, use the [Homebridge platform plugin
+> template](https://github.com/homebridge/homebridge-plugin-template).
+
+<details>
+<summary>Original template README</summary>
+
 <p align="center">
 
 <img src="https://github.com/homebridge/branding/raw/latest/logos/homebridge-wordmark-logo-vertical.png" width="150">
@@ -189,3 +200,5 @@ For reference, the current criteria are:
 ### Useful Links
 Note these links are here for help but are not supported/verified by the Homebridge team
 - [Custom Characteristics](https://github.com/homebridge/homebridge-plugin-template/issues/20)
+
+</details>
