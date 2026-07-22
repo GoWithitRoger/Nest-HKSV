@@ -1,7 +1,7 @@
 # Nest-HKSV
 
-> **Archived template copy.** This repository preserves a Homebridge platform-plugin template. I kept
-> it for reference, but it never became an installable Nest integration and I do not maintain it.
+> **Archived template copy.** This repository preserves a Homebridge platform-plugin template. It
+> remains here for reference, but it never became an installable Nest integration and is not maintained.
 >
 > For a current starting point, use the [Homebridge platform plugin
 > template](https://github.com/homebridge/homebridge-plugin-template).
